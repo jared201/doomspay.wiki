@@ -1,0 +1,1 @@
+Doomspay Wiki will be our living documentation as we develop and move this product to a solid usable application
